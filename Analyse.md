@@ -1,4 +1,4 @@
-## Opdracht
+## De opdracht
 De opdracht is om responsive website met een goede flow te leveren, die gebaseerd is op de huisstijl, op voor de opdrachtgever. We moeten een landingspagina maken met een aantal nieuwe details pagina’s worden gemaakt: contact, hoe werkt het en een pagina die uitlegt hoe de app omgaat met de privacy van gebruikers. 
 
 ## Voorbereiding en Analyseren
