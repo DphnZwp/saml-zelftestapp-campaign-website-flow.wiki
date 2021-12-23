@@ -12,6 +12,13 @@ De rode pijlen beschrijven of het een wegwijsbord is of een straatnaam en de bla
 ### Privacypagina, overonspagina en contactpagina
 ![IMG_1273](https://user-images.githubusercontent.com/69635977/147264759-ef17e3b4-4628-4700-88d2-79b7008346e6.jpg)
 
+## Logo en iconen
+
+### Oude iconen en nieuwe iconen
+De enigste icoon die ik niet in de website heb gebruikt is de icoon van het mobieltje.
+
+![Iconen](https://user-images.githubusercontent.com/69635977/147266477-c0911914-9eaa-4a46-9936-cefa12e2f0ff.png)
+
 ## Ontwerp anders geworden
 Sommige pagina's zijn anders geworden tijdens het bouwen anders geworden tijdens het bouwen. Ik heb de functionaliteiten bij de homepagina in plaats van de informatiepagina gedaan zodat er meer informatie op de homepagina staat. De privacypagina is ook anders geworden, omdat we nieuwe content aangeleverd kregen van de opdrachtgever. Voor de rest heb ik de afbeeldingen bij de titels op de achtergrond gezet in plaats van ernaast. Ook heb ik de Google Maps map weggehaald bij de contactpagina, omdat de pagina anders te lang wordt. Dat waren alle redenen waarom het ontwerp anders is geworden.
 
