@@ -17,4 +17,6 @@ Het nummer wordt zwart, omdat je kan bellen. Het nadeel van deze kleur is dat he
 
 ![IMG_1283](https://user-images.githubusercontent.com/69635977/147293353-5d91d3f2-cc9e-4432-b710-952a9891da0d.PNG)
 
+De tekst inputs zien er kleiner uit op mobiel. Dit had ik niet verwacht, omdat de mobiele versie op desktop er normaal uitziet. Dus ik moet er de volgende keer beter opletten hoe groot een mobiel is vergeleken met het desktop.
+
 ![IMG_1284](https://user-images.githubusercontent.com/69635977/147293362-556d463f-412f-483e-b086-5dfed119a0e6.PNG)
