@@ -4,6 +4,7 @@ Vind je weg door de wiki:
 - [Analyse](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Analyse)
 - [Debriefing](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Debriefing)
 - [Ontwerp](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Ontwerp)
+- [Ontwerp](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Bouwen)
 
 Vind je weg door de repository:
 - [Code](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow)
