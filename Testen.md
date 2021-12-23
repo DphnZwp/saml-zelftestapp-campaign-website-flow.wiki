@@ -20,3 +20,6 @@ Het nummer wordt zwart, omdat je kan bellen. Het nadeel van deze kleur is dat he
 De tekst inputs zien er kleiner uit op mobiel. Dit had ik niet verwacht, omdat de mobiele versie op desktop er normaal uitziet. Dus ik moet er de volgende keer beter opletten hoe groot een mobiel is vergeleken met een desktop.
 
 <img src="https://user-images.githubusercontent.com/69635977/147293362-556d463f-412f-483e-b086-5dfed119a0e6.PNG" width="300"/>
+
+## Accessibility
+Dit is de enigste foutmelding bij accessibility bij Lighthouse: Lijsten bevatten niet alleen <li>-elementen en scriptondersteunende elementen (<script> en <template>). Dit was moeilijk voor mij om op te lossen, omdat er een hr (verticale lijn) en een select in de navigatie zit. Wanneer ik een li van de select en hr maak veranderen ze van plek. Ik had jammer genoeg weinig tijd om dit probleem op te lossen.
