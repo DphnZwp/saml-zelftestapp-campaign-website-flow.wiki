@@ -12,6 +12,9 @@ De rode pijlen beschrijven of het een wegwijsbord is of een straatnaam en de bla
 ### Privacypagina, overonspagina en contactpagina
 ![IMG_1273](https://user-images.githubusercontent.com/69635977/147264759-ef17e3b4-4628-4700-88d2-79b7008346e6.jpg)
 
+### Sitemap
+![Schermafbeelding 2021-12-23 213523](https://user-images.githubusercontent.com/69635977/147289518-cba5effb-08fe-4f4d-9c81-a4cbc52409b8.png)
+
 ## Logo en iconen
 TestAssistent had nog geen logo. Dus ik had een logo voor hun gemaakt. Ook wou ik wat nieuwe iconen voor het menu en een vraagteken icoon voor in de privacypagina.
 
