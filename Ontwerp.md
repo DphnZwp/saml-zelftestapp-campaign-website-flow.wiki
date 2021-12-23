@@ -1,3 +1,17 @@
 **Tijdens de ontwerpfase, hebben ik een aantal schetsen voor de nieuwe website gemaakt met behulp van pen en papier. Hierbij hebben ik de vorige website van de vorige sprint als voorbeeld genomen. Ook heb ik een logo en iconen gemaakt.**
 
 ## Schetsen
+De rode pijlen beschrijven of het een wegwijsbord is of een straatnaam en de blauwe pijlen geven aan waar naar welke pagina's de knoppen naartoe gaan (wireflows).
+
+### Wireflows en wegbewijzering
+![Wireflows met rode en blauwe pijlen](https://user-images.githubusercontent.com/69635977/147263868-d8e5b109-e20e-4aae-a099-54d6c5c7f1cb.jpg)
+
+### Homepagina en Informatiepagina
+![Schets homepagina en informatiepagina](https://user-images.githubusercontent.com/69635977/147264468-558b4c66-d829-4de8-bf64-b411d845644e.jpg)
+
+### Privacypagina, overonspagina en contactpagina
+![IMG_1273](https://user-images.githubusercontent.com/69635977/147264759-ef17e3b4-4628-4700-88d2-79b7008346e6.jpg)
+
+## Ontwerp anders geworden
+Sommige pagina's zijn anders geworden tijdens het bouwen anders geworden tijdens het bouwen. Ik heb de functionaliteiten bij de homepagina in plaats van de informatiepagina gedaan zodat er meer informatie op de homepagina staat. De privacypagina is ook anders geworden, omdat we nieuwe content aangeleverd kregen van de opdrachtgever. Voor de rest heb ik de afbeeldingen bij de titels op de achtergrond gezet in plaats van ernaast. Ook heb ik de Google Maps map weggehaald bij de contactpagina, omdat de pagina anders te lang wordt. Dat waren alle redenen waarom het ontwerp anders is geworden.
+
