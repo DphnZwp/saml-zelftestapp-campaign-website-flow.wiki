@@ -1,5 +1,9 @@
 Welkom bij de TestAssistent wiki!
 
 Vind je weg door de wiki:
+- [Analyse](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Analyse)
+- [Debriefing](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/wiki/Debriefing)
 
 Vind je weg door de repository:
+- [Code](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow)
+- [Issues](https://github.com/DphnZwp/saml-zelftestapp-campaign-website-flow/issues)
