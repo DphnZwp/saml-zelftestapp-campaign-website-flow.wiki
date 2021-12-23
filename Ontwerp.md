@@ -16,7 +16,7 @@ De rode pijlen beschrijven of het een wegwijsbord is of een straatnaam en de bla
 TestAssistent had nog geen logo. Dus ik had een logo voor hun gemaakt. Ook wou ik wat nieuwe iconen voor het menu en een vraagteken icoon voor in de privacypagina.
 
 ### Logo
-![Logo](https://user-images.githubusercontent.com/69635977/147266925-d26a551b-ba0c-489c-b8de-8027e2456a30.png)
+![Schermafbeelding 2021-12-23 172201](https://user-images.githubusercontent.com/69635977/147267069-4d43f943-8250-4ac9-a020-ce57805d2cbb.png)
 
 ### Oude iconen en nieuwe iconen
 De enigste icoon die ik niet in de website heb gebruikt is de icoon van het mobieltje.
