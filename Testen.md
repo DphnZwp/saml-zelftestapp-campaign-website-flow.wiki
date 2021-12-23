@@ -25,4 +25,5 @@ De tekst inputs zien er kleiner uit op mobiel. Dit had ik niet verwacht, omdat d
 Dit is de enigste foutmelding bij accessibility bij Lighthouse: Lijsten bevatten niet alleen
 ```html
 <li>
-```-elementen en scriptondersteunende elementen (<script> en <template>). Dit was moeilijk voor mij om op te lossen, omdat er een hr (verticale lijn) en een select in de navigatie zit. Wanneer ik een li van de select en hr maak veranderen ze van plek. Ik had jammer genoeg weinig tijd om dit probleem op te lossen.
+```
+-elementen en scriptondersteunende elementen (<script> en <template>). Dit was moeilijk voor mij om op te lossen, omdat er een hr (verticale lijn) en een select in de navigatie zit. Wanneer ik een li van de select en hr maak veranderen ze van plek. Ik had jammer genoeg weinig tijd om dit probleem op te lossen.
