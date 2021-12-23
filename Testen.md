@@ -15,8 +15,8 @@ Ik vind deze opties er wel mooi uitzien.
 ### Het nummer wordt zwart op de contactpagina
 Het nummer wordt zwart, omdat je kan bellen. Het nadeel van deze kleur is dat het een slechte contrast heeft op deze blauwe achtergrond. Dat is dus niet de bedoeling. Ik heb liever een andere lichte kleur hiervoor zoals licht blauw.
 
-![IMG_1283](https://user-images.githubusercontent.com/69635977/147293353-5d91d3f2-cc9e-4432-b710-952a9891da0d.PNG)
+<img src="https://user-images.githubusercontent.com/69635977/147293353-5d91d3f2-cc9e-4432-b710-952a9891da0d.PNG" width="300"/>
 
 De tekst inputs zien er kleiner uit op mobiel. Dit had ik niet verwacht, omdat de mobiele versie op desktop er normaal uitziet. Dus ik moet er de volgende keer beter opletten hoe groot een mobiel is vergeleken met een desktop.
 
-![IMG_1284](https://user-images.githubusercontent.com/69635977/147293362-556d463f-412f-483e-b086-5dfed119a0e6.PNG)
+<img src="https://user-images.githubusercontent.com/69635977/147293362-556d463f-412f-483e-b086-5dfed119a0e6.PNG" width="300"/>
