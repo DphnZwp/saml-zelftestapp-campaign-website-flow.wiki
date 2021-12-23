@@ -1,1 +1,1 @@
-**vsgsgrgdbdf**
+**De website moet responsive zijn. Dat betekend dat de website er goed uit moet zien op schermen van verschillende groottes. Ook moet ik controleren als de website 100% accebility heeft of niet.**
