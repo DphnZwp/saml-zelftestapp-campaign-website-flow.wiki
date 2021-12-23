@@ -5,12 +5,11 @@ Ik heb de website op Iphone 6 safari getest.
 
 ### De talen selectie ziet er niet uit zoals verwacht
 
-<img src="https://user-images.githubusercontent.com/69635977/147293146-95b9b79e-0d6c-40aa-b4b8-bbbc488e1c46.PNG" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="300"/>
+<img src="https://user-images.githubusercontent.com/69635977/147293146-95b9b79e-0d6c-40aa-b4b8-bbbc488e1c46.PNG" width="300"/>
 
 ### De opties van de selectie zien er ook anders uit
 Ik vind deze opties er wel mooi uitzien.
-
-![IMG_1282](https://user-images.githubusercontent.com/69635977/147293301-db75c50b-85e2-4643-854f-6417a42fd951.PNG)
+<img src="https://user-images.githubusercontent.com/69635977/147293301-db75c50b-85e2-4643-854f-6417a42fd951.PNG" width="300"/>
 
 ### Het nummer wordt zwart op de contactpagina
 Het nummer wordt zwart, omdat je kan bellen. Het nadeel van deze kleur is dat het een slechte contrast heeft op deze blauwe achtergrond. Dat is dus niet de bedoeling. Ik heb liever een andere lichte kleur hiervoor zoals licht blauw.
