@@ -10,7 +10,6 @@ Voordat ik begonnen was met programmeren heb ik wat code conventions voor mezelf
 - Bij de kopjes van comments zijn alle letters hoofdletters. Tussenkopjes beginnen wel met hoofdletter.
 
 ### CSS
-- Decloration Order in CSS.
 - Classnames bevatten lowercases en gebruiken dashes.
 - Gebruik betekenisvolle namen.
 - Geen imports gebruiken.
