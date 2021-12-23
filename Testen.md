@@ -10,7 +10,6 @@ Ik heb de website op Iphone 6 safari getest.
 ### De opties van de selectie zien er ook anders uit
 Ik vind deze opties er wel mooi uitzien.
 
-
 <img src="https://user-images.githubusercontent.com/69635977/147293301-db75c50b-85e2-4643-854f-6417a42fd951.PNG" width="300"/>
 
 ### Het nummer wordt zwart op de contactpagina
