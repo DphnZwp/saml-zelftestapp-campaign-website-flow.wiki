@@ -5,7 +5,7 @@ Ik heb de website op Iphone 6 safari getest.
 
 ### De talen selectie ziet er niet uit zoals verwacht
 
-![IMG_1281](https://user-images.githubusercontent.com/69635977/147293146-95b9b79e-0d6c-40aa-b4b8-bbbc488e1c46.PNG | width=100)
+<img src="https://user-images.githubusercontent.com/69635977/147293146-95b9b79e-0d6c-40aa-b4b8-bbbc488e1c46.PNG" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="200"/>
 
 ### De opties van de selectie zien er ook anders uit
 Ik vind deze opties er wel mooi uitzien.
