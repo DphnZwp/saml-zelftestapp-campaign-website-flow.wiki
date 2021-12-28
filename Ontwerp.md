@@ -10,9 +10,17 @@ De rode pijlen beschrijven of het een wegwijsbord is of een straatnaam en de bla
 ![Schets homepagina en informatiepagina](https://user-images.githubusercontent.com/69635977/147264468-558b4c66-d829-4de8-bf64-b411d845644e.jpg)
 
 ### Privacypagina, overonspagina en contactpagina
-![IMG_1273](https://user-images.githubusercontent.com/69635977/147264759-ef17e3b4-4628-4700-88d2-79b7008346e6.jpg)
+![Schets privacypagina, overonspagina en contactpagina](https://user-images.githubusercontent.com/69635977/147264759-ef17e3b4-4628-4700-88d2-79b7008346e6.jpg)
 
-### Sitemap
+## Schetsen mobiel
+
+### Homepagina en Informatiepagina
+![Schets mobiele versie homepagina en informatiepagina](https://user-images.githubusercontent.com/69635977/147599970-ce04833f-e7e6-4ba9-95f4-197a0a3050f5.jpg)
+
+### Privacypagina, overonspagina en contactpagina
+![Schets mobiele versie privacypagina, overonspagina en contactpagina](https://user-images.githubusercontent.com/69635977/147600061-4a840cb9-fe6e-4ac3-8868-4ec913b30664.jpg)
+
+## Sitemap
 ![sitemap](https://user-images.githubusercontent.com/69635977/147290985-e3321239-b9b8-4b5e-9a45-3897b0cd7163.png)
 
 ## Logo en iconen
